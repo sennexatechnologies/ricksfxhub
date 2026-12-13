@@ -1,0 +1,14 @@
+{
+  "title": "Forex Education, Trading Strategies & Market Insights | Ricksfxhub",
+  "description": "Develop your understanding of the financial markets through structured forex education, practical market insights and a disciplined approach to trading.",
+  "openGraph": {
+    "image": "/social-card.png"
+  },
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
